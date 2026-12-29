@@ -1,6 +1,8 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
+from fastapi.responses import FileResponse
+From fastapi.staticfiles import staticfiles
 
 app = FastAPI(title="Urban Style API")
 
@@ -27,7 +29,7 @@ class Pedido(BaseModel):
 
 @app.get("/")
 def inicio():
-    return {"mensaje": "Bienvenido a Urban Style"}
+    return FileResponse("index.html")
 
 @app.get("/productos")
 def listar_productos():
@@ -55,3 +57,4 @@ def consultar_pedido(pedido_id: int):
         if pedido["id"] == pedido_id:
             return pedido
     return {"error": "Pedido no encontrado"}
+    app.mount("/", StaticFiles(directory=".", html=True), name="web")
