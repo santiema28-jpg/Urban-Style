@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>URBAN STYLE</h1>
+    <p>Encontrá tu estilo</p>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#carrito">Carrito</a>
+    </nav>
+</header>
+
+<main>
+    <section id="inicio" class="bienvenida">
+        <h2>Bienvenido a Urban Style</h2>
+        <p>Tu tienda virtual de moda urbana.</p>
+    </section>
+
+    <section id="productos">
+        <h2>Nuestros productos</h2>
+        <div id="lista-productos">Cargando productos...</div>
+    </section>
+
+    <section id="carrito">
+        <h2>Mi carrito</h2>
+        <div id="lista-carrito"></div>
+        <h3 id="total">Total: $0</h3>
+
+        <input id="cliente" type="text" placeholder="Nombre del cliente">
+
+        <button onclick="finalizarCompra()">Finalizar compra</button>
+        <p id="mensaje"></p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Urban Style</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
