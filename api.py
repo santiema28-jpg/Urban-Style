@@ -57,4 +57,4 @@ def consultar_pedido(pedido_id: int):
         if pedido["id"] == pedido_id:
             return pedido
     return {"error": "Pedido no encontrado"}
-    app.mount("/", StaticFiles(directory=".", html=True), name="web")
+    app.mount("/Static",(directory="."), name="static")
