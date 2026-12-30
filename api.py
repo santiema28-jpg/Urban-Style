@@ -2,7 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 from fastapi.responses import FileResponse
-From fastapi.staticfiles import staticfiles
+from fastapi.staticfiles import Staticfiles
 
 app = FastAPI(title="Urban Style API")
 
